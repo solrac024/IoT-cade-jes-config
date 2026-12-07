@@ -14,4 +14,3 @@ spec:
       protocol: TCP
       port: 8888
       targetPort: 8888
-```[span_7](start_span)[span_7](end_span)[span_8](start_span)[span_8](end_span)[span_9](start_span)[span_9](end_span)
